@@ -1,0 +1,53 @@
+ASTRO ENGINEERS DISCORD STICKERS
+
+In Discord desktop or web, go to Server Settings > Stickers > Upload Sticker.
+Choose a file, enter the sticker name, and choose the suggested emoji.
+The description below is ready to paste into the optional description field.
+
+Static PNGs contain 12 still images. Animated APNGs contain four looping PNGs.
+Use an animated version in place of its static counterpart if saving slots.
+The preview GIF is for browsing the pack.
+
+Welcome | 👋
+An astronaut waves from a blue-lit airlock. Text reads Welcome!
+Welcome Animated | 👋
+Cyan stars shimmer around a waving astronaut. Text reads Welcome!
+
+O7 | 🫡
+A chrome-armored astronaut salutes beside the AE compass. Text reads O7.
+
+GG | 🤝
+Two astronauts bump fists in a gold and blue burst. Text reads GG!
+
+Coffee Break | ☕
+An astronaut takes a break with a steaming mug. Text reads Coffee Break.
+
+Lua Magic | 💻
+An engineer conjures glowing code and a crescent. Text reads Lua Magic.
+Lua Magic Animated | 💻
+Electric-blue sparks swirl around a hologram. Text reads Lua Magic.
+
+Shipped | 📦
+An engineer raises a release package with a checkmark. Text reads Shipped!
+
+Found It | 🐛
+An engineer points at a bug under a spotlight. Text reads Found It.
+
+Calibrating | 🔧
+An engineer tunes a glowing instrument. Text reads Calibrating.
+
+Mining Ops | ⛏️
+An astronaut holds orange ore crystals. Text reads Mining Ops.
+
+Cargo Secure | 📦
+An astronaut straps down stacked cargo crates. Text reads Cargo Secure.
+
+Liftoff | 🚀
+A shuttle lifts off on two cyan engine trails. Text reads Liftoff!
+Liftoff Animated | 🚀
+Light pulses down two blue shuttle trails. Text reads Liftoff!
+
+Astro Engineers | ⚙️
+The silver AE compass and gear are crossed by a cyan orbit. Text reads Astro Engineers.
+Astro Engineers Animated | ⚙️
+A star sweeps across the crest's blue orbit. Text reads Astro Engineers.
